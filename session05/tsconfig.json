@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+
+    "module": "nodenext",
+    "target": "es6",
+    "types": [],
+
+    "lib": ["es6", "DOM"],
+  },
+  "include": ["src/**/*"]
+}
